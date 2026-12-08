@@ -8,6 +8,7 @@ An all-in-one study web application designed specifically for Spanish Baccalaure
 
 ## Overview
 **BachillerAI-Suite** leverages generative AI to streamline exam preparation, break down complex concepts, and offer tailored study support aligned with the Spanish curriculum.
+**WEB INFORMATION** Designed with Spanish-speaking students in mind to help them prepare for their studies.
 
 ## Tech Stack
 * **Frontend:** HTML5, CSS3, Vanilla JavaScript
